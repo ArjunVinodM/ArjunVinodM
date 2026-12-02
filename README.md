@@ -26,4 +26,4 @@ I build and maintain Django APIs for web and mobile applications. My work includ
 | Background jobs and notifications | Celery, Firebase Cloud Messaging |
 | Infrastructure and storage | Ubuntu, Gunicorn, Nginx, Amazon S3, DigitalOcean Spaces |
 
-[Connect on LinkedIn](https://www.linkedin.com/in/arjun-vinod-m/)
+[Connect on LinkedIn]([https://www.linkedin.com/in/arjun-vinod-m/](https://www.linkedin.com/in/arjun-vinod-m-235379257?utm_source=share_via&utm_content=profile&utm_medium=member_android))
